@@ -1,4 +1,4 @@
-# Landing page interativa com GSAP
+# Landing Page Animada
 
 Projeto de estudo de desenvolvimento front-end e animações, com uma landing page temática de bebidas. O desenvolvimento contou com apoio de IA como ferramenta de aprendizado.
 
@@ -25,8 +25,8 @@ React 19 · TypeScript · GSAP 3 · Vite 7 · Tailwind CSS · pnpm
 Pré-requisitos: Node.js 22.12+ e pnpm 10.
 
 ```bash
-git clone https://github.com/TheLastRenato/gsap-first-project.git
-cd gsap-first-project
+git clone https://github.com/TheLastRenato/landing-page-animada.git
+cd landing-page-animada
 pnpm install
 pnpm dev
 ```

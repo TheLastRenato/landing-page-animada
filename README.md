@@ -1,20 +1,43 @@
-# 🚀 GSAP First Project
-Este projeto é uma aplicação web desenvolvida com o objetivo de praticar animações utilizando o GSAP (GreenSock Animation Platform), uma poderosa biblioteca JavaScript para criação de animações modernas e performáticas.
-O desenvolvimento contou com o suporte de inteligência artificial como ferramenta de aprendizado, auxiliando na compreensão e aplicação dos conceitos do GSAP
+# Landing page interativa com GSAP
 
-## 📌 Sobre o Projeto
+Projeto de estudo de desenvolvimento front-end e animações, com uma landing page temática de bebidas. O desenvolvimento contou com apoio de IA como ferramenta de aprendizado.
 
-O objetivo deste projeto é explorar conceitos de animação no front-end, criando interações suaves e visuais atrativos para o usuário.
+## Destaques
 
-Foram utilizadas animações com foco em:
-- Transições de elementos
-- Animações baseadas em scroll
-- Sequenciamento com timeline
-- Efeitos visuais modernos
+- Seções de apresentação, benefícios, sabores e depoimentos.
+- Componentes de animação e revelação durante a rolagem.
+- Organização da interface em componentes React.
+- Hook dedicado à integração com GSAP ScrollTrigger.
 
-## 🛠️ Tecnologias Utilizadas
+## Stack
 
-- HTML5
-- CSS3
-- JavaScript
-- GSAP
+React 19 · TypeScript · GSAP 3 · Vite 7 · Tailwind CSS · pnpm
+
+## Estrutura
+
+- `client/src/pages/`: páginas.
+- `client/src/components/`: seções e componentes de interface.
+- `client/src/hooks/`: hooks reutilizáveis.
+- `server/index.ts`: entrada do servidor.
+
+## Como executar
+
+Pré-requisitos: Node.js 22.12+ e pnpm 10.
+
+```bash
+git clone https://github.com/TheLastRenato/gsap-first-project.git
+cd gsap-first-project
+pnpm install
+pnpm dev
+```
+
+Abra o endereço informado pelo Vite.
+
+| Comando | Finalidade |
+| --- | --- |
+| `pnpm check` | Verificação de tipos |
+| `pnpm build` | Build de produção |
+| `pnpm preview` | Prévia do build |
+| `pnpm format` | Formatação |
+
+A execução e o build não foram testados nesta revisão documental.
